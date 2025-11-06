@@ -1,0 +1,55 @@
+name: my_app
+description: A new Flutter project
+
+publish_to: 'none' # Remove this line if you plan to publish
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.1.1
+  firebase_auth: ^6.1.0
+  cloud_firestore: ^6.0.2
+  firebase_storage: ^13.0.2
+  provider: ^6.0.5
+  share_plus: ^12.0.0
+  path_provider: ^2.0.15
+  screenshot: ^3.0.0
+  fluttertoast: ^9.0.0
+  image_picker: ^0.8.7+5
+  google_fonts: ^6.2.1
+  flutter_colorpicker: ^1.0.3
+
+dev_dependencies:
+   flutter_test:
+     sdk: flutter
+   flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true 
+  assets:
+    - assets/themes/backimg_2.jpg
+    - assets/themes/image6.jpeg
+    - assets/themes/back_quote_img.jpg
+    - assets/themes/images6.jpeg
+    - assets/themes/img_3.jpg
+    - assets/themes/img_4.jpg
+    - assets/themes/img_5.jpg
+
+  fonts:
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/Lobster-Regular.ttf
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/Pacifico-Regular.ttf
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Regular.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
